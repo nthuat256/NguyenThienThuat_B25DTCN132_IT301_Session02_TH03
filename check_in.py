@@ -12,12 +12,12 @@ BAGGAGE_LIMIT = 20
 
 
 def make_passengers():
-    """Có sẵn. Trả về bản sao danh sách mẫu."""
+    """Có sẵn. Trả về bản sao danh sách mẫu (đã xếp tăng dần theo mã)."""
     return [p[:] for p in SAMPLE_PASSENGERS]
 
 
 def format_passenger(p):
-    """Có sẵn. Định dạng một hành khách."""
+    """Có sẵn. "AB123 | Nguyễn Minh An | 15 kg".""""
     return f"{p[0]} | {p[1]} | {p[2]} kg"
 
 
