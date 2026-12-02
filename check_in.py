@@ -17,7 +17,7 @@ def make_passengers():
 
 
 def format_passenger(p):
-    """Có sẵn. "AB123 | Nguyễn Minh An | 15 kg".""""
+    """Có sẵn. "AB123 | Nguyễn Minh An | 15 kg"."""
     return f"{p[0]} | {p[1]} | {p[2]} kg"
 
 
